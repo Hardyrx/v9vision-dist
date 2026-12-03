@@ -1,17 +1,17 @@
 {
-    "gerado_em":  "2026-11-29T11:35:30Z",
+    "gerado_em":  "2026-12-03T01:02:03Z",
     "arquivos":  {
-                     "BR":  "bccc79d92cc621373a2c033f9448c7f9dcb6391606a7ff971607ef8a34000a3b",
-                     "canais_BR":  "ba9636317784d3cf4d7ef421d47573d914a6db6c97aa42c5ac9dfbe5c46ab38e",
-                     "virais_BR":  "6e72739bcb1643d1dae34e915292ef48d535e6a85b3bd572bcd3e6aee001bb9d",
-                     "US":  "cdbe814a56e4af82443037cb34440de9966e3beeec4441d6ba1c74cd3e248895",
-                     "canais_US":  "e91804fb2101812d0d6671e20c7056d285a7167a8b98fca3eeba654443c46425",
-                     "virais_US":  "b22fd8c31514a1c869306503f13667d82b82361c393a2e6e27e81b3b3c6a52de",
-                     "MX":  "6eb2d6fb0b9d984ea5e4310100be48926b6968a181c57a37401dd6cd9c262108",
-                     "canais_MX":  "4e20c8d88cb8f82e97e26cfeefa968956851a58ce64741444112da8d584a718d",
-                     "virais_MX":  "8b77b8897730412b88e4c7091f8bac0b154a6003c48f6817066db126e9c79389",
-                     "DE":  "90ef1e87d513e7458a542cfd1c8976749b3250deea3ae8523d18c4f9774939b9",
-                     "canais_DE":  "b09f333390c60be0747ff5bd0777b41a7743a0d87aceceba48a4a1fa89b16ff1",
-                     "virais_DE":  "ef1e4cbf19eac6dcbc0920a512d64d04fcb8440e4ec6891e66ff3bb7b7fe1c55"
+                     "BR":  "0d3167eaafb321d6359f4979d4260cc9eba24b45d229d235edcc9d7fe963fbb1",
+                     "canais_BR":  "d44e50ee91ff868b33b631ada9f47cfa08860bbea11f6d858cf83b552ca23fe9",
+                     "virais_BR":  "f5a699ddec373ed09c2b493d62477970cdd4fffa0eddc95a942198f387182911",
+                     "US":  "29f2a43283f7f2bc25995c41bfd593bc8c3334f5e0fe0241c9f8db2f45eacd66",
+                     "canais_US":  "8ee243a54d681bf119f53d535b91de8b410fdb1198926c116cd476c63f8f632a",
+                     "virais_US":  "2cddeb52dcdd3c047f86fd86af9f297a45d4496d4cad041a9afb5d8ebf2ef074",
+                     "MX":  "3345ea65a6cd97a7e1ada340055e09b15771fdf8331b357ea685ff1482c33e8c",
+                     "canais_MX":  "d61771ee091e1f31d4acf8916e30381416d159ed12a3c9804d03534d89f46802",
+                     "virais_MX":  "4441531ce004a25e5a856e6a1700567f3c11bd5400f464818811da5555fc4414",
+                     "DE":  "6bfa598f4bbdcb68eb11e202ba1927a566dfc6404b0583794d84907b26cac59f",
+                     "canais_DE":  "c1366c774cc27afe2eb5aff34b8d75a6cc2c23422163ef60deebfb8078ef4a69",
+                     "virais_DE":  "adcf5b129706466db0f624ca2d2a8b88fdc535f5b575d22c210bab852dc7ab80"
                  }
 }
