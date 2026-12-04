@@ -1,17 +1,17 @@
 {
-    "gerado_em":  "2026-12-04T06:52:57Z",
+    "gerado_em":  "2026-12-04T17:06:02Z",
     "arquivos":  {
-                     "BR":  "6bc9f87ef9cf05be49ee7d8ac03ae42c6b174559da65ffe85955c983a856665b",
-                     "canais_BR":  "becd810b99690d0d2e1c806aa5cb6108849a87c71c5d4f62a2da8631ad7a6527",
-                     "virais_BR":  "e7c45f1dcade8d5d088324d79043096260edde485bb0b5e447557ba6eb262874",
-                     "US":  "d25a51eceed5f5db812fda383329f6ff70dc5338eef3fd7f60f309e84ab9ccd1",
-                     "canais_US":  "49fab0eeabadb9b73239cf9e93a027db9f8e996252bcb2db65db641076ecc605",
-                     "virais_US":  "7ef1c64dc22901cb7754443a1439db786def09312271d4d69cf29524ab4ba9d2",
-                     "MX":  "689aeb517b5fdc8f33987fe14bb6a6239acf1e074e074a1428306fe95253ec37",
-                     "canais_MX":  "f87477e67a4375438f8a45e950976c10fbd13c6e2a1e4a6c3c2a04e95cca0def",
-                     "virais_MX":  "3cacd25478bd39452c4c304aa5a4ed34971ab3ceb94b43b7494484ccdabe0c7b",
-                     "DE":  "5f9a28cc79f5806ec8faf6ee286293c336d23ec32b3337bd375e0cd2d671b010",
-                     "canais_DE":  "185fa657ca5205a3f0e5ab4ad965f2892cbea0e9700a9b376e1b41fca4023bf7",
-                     "virais_DE":  "d137e3eefa9dba9d10616badebbe6cab9ffe74f8983ea9eb182c217839ba9686"
+                     "BR":  "21ce88aaefc39440bc34bc3d22540245d05447cd2b7b1fe86d1b4e98efa164b3",
+                     "canais_BR":  "d76a4f0cafba46d8838d3409bc3b0027b7241c640097fc403cd69ce2b6da6014",
+                     "virais_BR":  "f328ad2277df62cb86a66bcd8579c4076c6bf0e7cca010be6822332e370f3920",
+                     "US":  "9153a136c7e0cb539955e20cda56637bff4b67757ed2e4748d41f104f26510fb",
+                     "canais_US":  "5cc6b0095169fd917d7c49efff1e9de67c2fe6198109c5441d30712cf5923e48",
+                     "virais_US":  "615075945de207f081399069c7ac321c87c258760ec481f1a0085511d1cf8715",
+                     "MX":  "6f78d93f437685e73abe8482eb696f03efd50de087f78e5f697e4dd83534c658",
+                     "canais_MX":  "03149a7afe6dedb25f3401ab859b82e5a7a99b2828085cae2dd6d6fbc24f51a9",
+                     "virais_MX":  "29a26331f4013cbd211c3eaf3e5d3364343ee8ab2bb5dbc05dc882c2a42aab02",
+                     "DE":  "786f3556266aa0b059ed2ebad9eda697ae5095af00b010d61ce83327926f9d0a",
+                     "canais_DE":  "52782b72260c33b493b2ac0108f33c8ba480739eaf3ee4658d80c918a9b9d53d",
+                     "virais_DE":  "bd965e1f2d9b93a42caf249871bbbd5bf491dd02f21926064d54d36e65230ffa"
                  }
 }
