@@ -1,9 +1,9 @@
 {
- "versao": "2026.12.16-33f58fb",
+ "versao": "2026.12.28-15cefed",
  "arquivo": "app.v9pkg",
- "sha256": "9f04eb15896e407fcaac743cc2df77f454a1c8a4eda322473ade765275781f9e",
- "tamanho": 38834867,
- "publicado_em": "2026-12-16 11:28:42",
+ "sha256": "157f4ff9597dcbfb8864b165679334a35649e38e8d1990231fc331351c0f1373",
+ "tamanho": 38883996,
+ "publicado_em": "2026-12-28 00:03:33",
  "chave_id": "36741a5a0b46",
  "plataformas": [
   "windows",
